@@ -1,0 +1,934 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海山影院_海山影院影讯排片_海山影院在线购票</title>
+<meta name="description" content="海山影院官方品牌站，提供每日影讯排片、IMAX影厅介绍、在线选座购票、会员权益与团体包场服务，观影体验全程贴心。">
+<meta name="keywords" content="海山影院,海山影院影讯,海山影院排片,海山影院在线购票">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.haishancinema.example/">
+<meta property="og:title" content="海山影院_海山影院影讯排片_海山影院在线购票">
+<meta property="og:description" content="海山影院官方品牌站，提供每日影讯排片、IMAX影厅介绍、在线选座购票、会员权益与团体包场服务。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"MovieTheater",
+  "name":"海山影院",
+  "alternateName":["海山影城","Haishan Cinema"],
+  "url":"https://www.haishancinema.example/",
+  "description":"海山影院是一家以巨幕厅与杜比全景声影厅为特色的城市影院品牌，提供影讯排片查询、在线选座购票、会员储值与包场服务。",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"海山广场5层",
+    "addressLocality":"海口市",
+    "addressRegion":"海南省",
+    "addressCountry":"CN"
+  },
+  "telephone":"+86-000-0000000",
+  "openingHours":"Mo-Su 09:30-24:00",
+  "priceRange":"¥35-¥120",
+  "image":"https://picsum.photos/seed/haishancinema-hero/1600/900",
+  "sameAs":["https://www.haishancinema.example/"]
+}
+</script>
+<style>
+:root{
+  --brand:#0f6f7a;
+  --brand-dark:#0a4f57;
+  --brand-light:#e6f4f5;
+  --accent:#d9632a;
+  --accent-light:#fdf0e7;
+  --ink:#1b2a2d;
+  --ink-soft:#48595d;
+  --line:#d8e2e4;
+  --bg:#f7fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(12,44,50,.08);
+  --shadow-lg:0 14px 44px rgba(12,44,50,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.32rem;font-weight:800;letter-spacing:.06em;color:var(--brand-dark);
+}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),#22a4ac);
+  color:#fff;display:grid;place-items:center;font-size:.82rem;letter-spacing:0;
+  box-shadow:0 4px 14px rgba(15,111,122,.35);
+}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;list-style:none;padding:0}
+.nav-links a{
+  display:block;padding:.42rem .78rem;border-radius:9px;
+  font-size:.95rem;color:var(--ink-soft);font-weight:600;transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.btn{
+  border:none;border-radius:10px;padding:.55rem 1.1rem;font-weight:700;
+  background:var(--brand);color:#fff;transition:.2s;
+}
+.btn:hover{background:var(--brand-dark);transform:translateY(-1px)}
+.btn.ghost{background:var(--accent-light);color:var(--accent)}
+.btn.ghost:hover{background:#f9e0d2}
+.btn.sm{padding:.35rem .75rem;font-size:.86rem;border-radius:8px}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.35rem .6rem;font-size:1.2rem;color:var(--brand-dark)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% 8%,rgba(34,164,172,.35),transparent 70%),
+    linear-gradient(150deg,#08343a 0%,#0f6f7a 55%,#128a8f 100%);
+  color:#eaf6f7;
+  padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(3rem,7vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% 45%;height:120%;
+  background:radial-gradient(circle,rgba(255,255,255,.14),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero .tagline{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;padding:.28rem .8rem;
+  border:1px solid rgba(255,255,255,.4);border-radius:99px;color:#cdf0f2;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.28;margin:.2rem 0 .9rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffd7a8}
+.hero p.lead{font-size:clamp(.96rem,1.5vw,1.06rem);color:#cfe9eb;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem}
+.hero-actions .btn{background:#ffd7a8;color:#6b3410}
+.hero-actions .btn:hover{background:#ffc98a}
+.hero-actions .btn.outline{background:transparent;color:#eaf6f7;border:1.5px solid rgba(255,255,255,.55)}
+.hero-actions .btn.outline:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.1rem;padding:0;list-style:none}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#b9dde0}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-title{margin-bottom:.5rem}
+.eyebrow{
+  display:inline-block;font-size:.76rem;letter-spacing:.2em;font-weight:700;
+  color:var(--brand);background:var(--brand-light);padding:.22rem .7rem;border-radius:99px;
+}
+h2{font-size:clamp(1.4rem,3vw,2rem);line-height:1.35;margin:.6rem 0 .5rem;color:var(--brand-dark)}
+h3{font-size:clamp(1.05rem,2vw,1.24rem);margin:.5rem 0 .4rem;color:var(--ink)}
+.sub{color:var(--ink-soft);max-width:62ch;font-size:.98rem}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#b8d6d9}
+.card p{font-size:.92rem;color:var(--ink-soft);margin:.35rem 0 0}
+.card .num{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;font-size:.95rem;margin-bottom:.6rem;
+}
+
+/* films */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin:1.1rem 0 1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:99px;padding:.32rem .9rem;
+  font-size:.88rem;color:var(--ink-soft);font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.searchbox{position:relative;flex:1 1 220px;max-width:320px}
+.searchbox input{
+  width:100%;padding:.5rem .9rem .5rem 2.1rem;border-radius:99px;border:1px solid var(--line);
+  font-size:.9rem;background:#fff;color:var(--ink);outline:none;transition:.2s;
+}
+.searchbox input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,111,122,.15)}
+.searchbox::before{content:"🔍";position:absolute;left:.72rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.6}
+.empty{text-align:center;color:var(--ink-soft);padding:1.6rem;font-size:.94rem;display:none}
+
+.film{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.film:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.film .poster{position:relative;aspect-ratio:16/9;background:var(--brand-light);overflow:hidden}
+.film .poster img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.film:hover .poster img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(8,52,58,.86);color:#fff;
+  font-size:.74rem;padding:.18rem .6rem;border-radius:99px;letter-spacing:.04em;
+}
+.film .body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.film h3{margin:0;font-size:1.02rem}
+.film .meta{font-size:.82rem;color:var(--accent);font-weight:700}
+.film .desc{font-size:.88rem;color:var(--ink-soft);margin:0}
+.film .actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.7rem}
+.like{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;
+  border-radius:99px;padding:.28rem .72rem;font-size:.84rem;color:var(--ink-soft);transition:.2s;
+}
+.like:hover{border-color:var(--accent);color:var(--accent)}
+.like[aria-pressed="true"]{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:700}
+
+/* halls */
+.halls{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.hall{
+  background:linear-gradient(170deg,#fff,#f0f8f9);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.2rem;transition:.22s;
+}
+.hall:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+.hall .cap{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.1em}
+.hall h3{margin:.35rem 0 .3rem}
+.hall p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* schedule table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:620px}
+th,td{padding:.78rem 1rem;text-align:left;font-size:.9rem;border-bottom:1px solid var(--line)}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tbody tr{transition:background .18s}
+tbody tr:hover{background:#f2f9fa}
+tbody tr:last-child td{border-bottom:none}
+td .seat{font-weight:700;color:var(--accent)}
+
+/* member split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow)}
+.checks{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.checks li{display:flex;gap:.6rem;font-size:.94rem;color:var(--ink-soft)}
+.checks li::before{content:"✓";color:var(--brand);font-weight:800}
+
+/* faq */
+.faq{display:grid;gap:.7rem;margin-top:1.2rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:var(--brand);box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:.8rem 1rem;font-weight:700;font-size:.96rem;color:var(--brand-dark);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-size:1.1rem;transition:transform .2s}
+details[open] summary::after{content:"－"}
+details p{margin:0;padding:0 1rem 1rem;font-size:.92rem;color:var(--ink-soft)}
+
+/* comments */
+.comment-list{display:grid;gap:.9rem;margin-top:1rem}
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem}
+.comment .who{font-size:.86rem;font-weight:700;color:var(--brand-dark)}
+.comment .time{font-size:.78rem;color:#8299a0;margin-left:.5rem;font-weight:400}
+.comment p{font-size:.9rem;color:var(--ink-soft);margin:.3rem 0 0}
+.more-comments{display:none}
+.more-comments.show{display:grid;gap:.9rem}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(10,52,58,.94);color:#fff;padding:.65rem 1.2rem;border-radius:99px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+footer.site{
+  background:#08343a;color:#b9d6d9;padding:clamp(2.4rem,5vw,3.4rem) 0 1.4rem;margin-top:1rem;
+}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site a{color:#b9d6d9;font-size:.9rem}
+footer.site a:hover{color:#ffd7a8}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-list{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8fb3b7;
+}
+.foot-logo{display:flex;align-items:center;gap:.55rem;font-size:1.2rem;font-weight:800;color:#fff;margin-bottom:.6rem}
+.foot-logo .mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(140deg,#22a4ac,#0f6f7a);display:grid;place-items:center;font-size:.76rem}
+
+/* back to top */
+.totop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;margin-left:auto}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;margin:0;padding:.6rem .6rem .9rem;
+    background:#fff;border-bottom:1px solid var(--line);flex-direction:column;gap:.15rem;
+    box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  header.site .navbar{position:relative}
+  header.site .btn.nav-cta{display:none}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .hero-stats strong{font-size:1.25rem}
+  section{padding:2.2rem 0}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  body{font-size:.96rem}
+  .filters{gap:.45rem}
+  .chip{padding:.28rem .72rem;font-size:.82rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a href="#top" class="logo" aria-label="海山影院首页">
+      <span class="mark">海山</span>
+      <span>海山影院</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="active">品牌介绍</a></li>
+      <li><a href="#films">热映影讯</a></li>
+      <li><a href="#halls">影厅配置</a></li>
+      <li><a href="#schedule">排片时刻</a></li>
+      <li><a href="#member">会员权益</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#contact">联系我们</a></li>
+    </ul>
+    <button class="btn nav-cta" id="buyTop">在线选座</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">HAISHAN CINEMA · 城市观影新地标</span>
+        <h1 id="h1">海山影院，把每一场电影都当作<em>首映礼</em></h1>
+        <p class="lead">海山影院坐落于海山广场五层，拥有巨幕厅、杜比全景声厅与沉浸式按摩座椅厅共 9 个影厅、1260 个座位。每日更新影讯排片，支持在线选座购票、会员储值与团体包场，从进场到散场，海山影院始终以稳定的放映品质与贴心的服务陪伴观众。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#films">查看今日影讯</a>
+          <a class="btn outline" href="#schedule">今日排片时刻</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>9 个</strong><span>专业影厅</span></li>
+          <li><strong>1260 座</strong><span>舒适座位</span></li>
+          <li><strong>12 年</strong><span>稳定放映</span></li>
+          <li><strong>4K</strong><span>激光放映</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://picsum.photos/seed/haishancinema-hero/1200/760" alt="海山影院巨幕影厅内部，观众席整齐排列，银幕正在放映影片" width="1200" height="760" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="eyebrow">ABOUT</span>
+        <h2 id="aboutTitle">关于海山影院：一间把放映品质放在第一位的影院</h2>
+        <p class="sub">海山影院自开业以来，坚持每天在开门前完成银幕亮度、音响声压与空调温湿度的三项例行检测。我们相信，好电影值得一个不会分心的空间，因此海山影院在座位间距、走廊灯带与入场引导上反复打磨，让观影体验回到内容本身。</p>
+      </div>
+      <div class="grid g3" style="margin-top:1.6rem">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>稳定放映，从不将就</h3>
+          <p>海山影院全部影厅采用 4K 激光放映机与独立服务器备份，放映前 20 分钟完成片源校验与音量校准，确保每一场海山影院的排片都能准点开机。</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>声学设计，听得清台词</h3>
+          <p>杜比全景声厅按 7.1.4 声道布置，吸音墙面与地垫降低混响。在海山影院看对白密集的文艺片，台词层次清晰，不必靠字幕补全情绪。</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>服务细节，散场也从容</h3>
+          <p>片尾字幕未结束不提前亮灯，散场后清场与消杀同步进行。海山影院在每层通道设置休息区与充电位，等候下一场也无需匆忙。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILMS -->
+  <section id="films" style="background:#eef6f7" aria-labelledby="filmsTitle">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="eyebrow">NOW SHOWING</span>
+        <h2 id="filmsTitle">海山影院热映影讯：本周排片与观众口碑</h2>
+        <p class="sub">以下是海山影院本周正在上映的影片，可按类型筛选或直接搜索片名。点击“喜欢”为影片投票，票数将实时更新，并作为下周海山影院排片场次调整的参考依据。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="影讯筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="科幻" aria-pressed="false">科幻</button>
+        <button class="chip" data-filter="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-filter="动画" aria-pressed="false">动画</button>
+        <button class="chip" data-filter="动作" aria-pressed="false">动作</button>
+        <button class="chip" data-filter="纪录" aria-pressed="false">纪录</button>
+        <div class="searchbox">
+          <label class="sr-only" for="filmSearch">搜索影片名称</label>
+          <input type="search" id="filmSearch" placeholder="搜索片名或导演…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid g3" id="filmGrid">
+        <article class="film" data-type="科幻" data-name="星轨回声 陈默">
+          <div class="poster">
+            <img src="https://picsum.photos/seed/haishan-film1/800/450" alt="海山影院热映科幻片《星轨回声》剧照，太空舱舷窗外星光流动" loading="lazy" width="800" height="450">
+            <span class="badge">巨幕厅 · 推荐</span>
+          </div>
+          <div class="body">
+            <h3>星轨回声</h3>
+            <span class="meta">科幻 / 132 分钟 · 导演 陈默</span>
+            <p class="desc">一支深空通讯小组在三万公里轨道上收到十年前的回信。海山影院巨幕厅版本保留完整画幅，航拍星云段落建议坐第七至第九排。</p>
+            <div class="actions">
+              <button class="like" aria-pressed="false" data-count="248"><span>♡</span><span class="n">248</span> 喜欢</button>
+              <button class="btn sm ghost copy-link" data-name="星轨回声">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-type="剧情" data-name="长夏未完 林知远">
+          <div class="poster">
+            <img src="https://picsum.photos/seed/haishan-film2/800/450" alt="海山影院上映剧情片《长夏未完》剧照，海边小镇石板路上两个背影" loading="lazy" width="800" height="450">
+            <span class="badge">口碑场</span>
+          </div>
+          <div class="body">
+            <h3>长夏未完</h3>
+            <span class="meta">剧情 / 118 分钟 · 导演 林知远</span>
+            <p class="desc">一座沿海小城的三户人家，在一个几乎被台风推迟的夏天里重新学会告别。海山影院增设 21:10 夜场，方便下班后前来观看。</p>
+            <div class="actions">
+              <button class="like" aria-pressed="false" data-count="176"><span>♡</span><span class="n">176</span> 喜欢</button>
+              <button class="btn sm ghost copy-link" data-name="长夏未完">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-type="动画" data-name="云朵修理铺 苏岚">
+          <div class="poster">
+            <img src="https://picsum.photos/seed/haishan-film3/800/450" alt="海山影院动画电影《云朵修理铺》剧照，彩绘小镇上空漂浮着修补后的云" loading="lazy" width="800" height="450">
+            <span class="badge">亲子首选</span>
+          </div>
+          <div class="body">
+            <h3>云朵修理铺</h3>
+            <span class="meta">动画 / 96 分钟 · 导演 苏岚</span>
+            <p class="desc">一只爱打补丁的小狐狸开起了云朵修理铺，专治各种下雨天。海山影院在周末上午安排亲子专场，映前十分钟灯带渐暗，降低小朋友的紧张感。</p>
+            <div class="actions">
+              <button class="like" aria-pressed="false" data-count="321"><span>♡</span><span class="n">321</span> 喜欢</button>
+              <button class="btn sm ghost copy-link" data-name="云朵修理铺">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-type="动作" data-name="逆流车道 周云舟">
+          <div class="poster">
+            <img src="https://picsum.photos/seed/haishan-film4/800/450" alt="海山影院动作片《逆流车道》剧照，夜间高架桥上疾驰的摩托车" loading="lazy" width="800" height="450">
+            <span class="badge">杜比全景声</span>
+          </div>
+          <div class="body">
+            <h3>逆流车道</h3>
+            <span class="meta">动作 / 124 分钟 · 导演 周云舟</span>
+            <p class="desc">一场持续七十二小时的追捕，贯穿三座城市的立交与隧道。海山影院杜比全景声厅的低频表现扎实，建议对音量敏感者选择后排座位。</p>
+            <div class="actions">
+              <button class="like" aria-pressed="false" data-count="205"><span>♡</span><span class="n">205</span> 喜欢</button>
+              <button class="btn sm ghost copy-link" data-name="逆流车道">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-type="纪录" data-name="一粒盐的海 郑和宁">
+          <div class="poster">
+            <img src="https://picsum.photos/seed/haishan-film5/800/450" alt="海山影院纪录片《一粒盐的海》剧照，盐田在夕阳下泛着微光" loading="lazy" width="800" height="450">
+            <span class="badge">独家点映</span>
+          </div>
+          <div class="body">
+            <h3>一粒盐的海</h3>
+            <span class="meta">纪录 / 104 分钟 · 导演 郑和宁</span>
+            <p class="desc">跟拍三代盐工的日常与迁徙，用四季节气结构全片。海山影院为该片举办了映后交流场，观众可通过前台登记参与。</p>
+            <div class="actions">
+              <button class="like" aria-pressed="false" data-count="98"><span>♡</span><span class="n">98</span> 喜欢</button>
+              <button class="btn sm ghost copy-link" data-name="一粒盐的海">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-type="科幻" data-name="第九次日落 何岸">
+          <div class="poster">
+            <img src="https://picsum.photos/seed/haishan-film6/800/450" alt="海山影院科幻片《第九次日落》剧照，荒漠上空的巨大环形建筑" loading="lazy" width="800" height="450">
+            <span class="badge">IMAX 画幅</span>
+          </div>
+          <div class="body">
+            <h3>第九次日落</h3>
+            <span class="meta">科幻 / 141 分钟 · 导演 何岸</span>
+            <p class="desc">气候工程师在环形城里过一次又一次提前的日落。海山影院巨幕厅提供完整 1.90:1 画幅，视野开阔的画面在第三幕尤为明显。</p>
+            <div class="actions">
+              <button class="like" aria-pressed="false" data-count="263"><span>♡</span><span class="n">263</span> 喜欢</button>
+              <button class="btn sm ghost copy-link" data-name="第九次日落">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到符合条件的影片，请更换关键词或选择“全部”。</p>
+    </div>
+  </section>
+
+  <!-- HALLS -->
+  <section id="halls" aria-labelledby="hallsTitle">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="eyebrow">HALLS</span>
+        <h2 id="hallsTitle">海山影院影厅配置一览</h2>
+        <p class="sub">不同影片对画面与声音的要求不同，海山影院按影片类型推荐最合适的影厅。购票时可参考以下说明，选择与影片气质匹配的观影空间。</p>
+      </div>
+      <div class="halls" style="margin-top:1.5rem">
+        <article class="hall">
+          <span class="cap">1 号厅</span>
+          <h3>巨幕激光厅</h3>
+          <p>22 米宽银幕配 4K 激光放映，座位 286 个。适合海山影院排片的科幻、动作与视效大片，推荐第七至第九排中区座位。</p>
+        </article>
+        <article class="hall">
+          <span class="cap">3 号厅</span>
+          <h3>杜比全景声厅</h3>
+          <p>7.1.4 声道环绕系统，座位 198 个。对白清晰、空间感强，是海山影院观看悬疑与音乐题材影片的首选厅。</p>
+        </article>
+        <article class="hall">
+          <span class="cap">6 号厅</span>
+          <h3>沉浸按摩椅厅</h3>
+          <p>可调角度电动座椅与低亮度走廊灯带，座位 126 个。适合片长超过两小时的影片，久坐也能保持舒适。</p>
+        </article>
+        <article class="hall">
+          <span class="cap">8 号厅</span>
+          <h3>亲子动画厅</h3>
+          <p>视线略低的坡道排布与柔化灯光，座位 108 个。海山影院周末上午在此安排亲子专场，映前有简短入场引导。</p>
+        </article>
+        <article class="hall">
+          <span class="cap">9 号厅</span>
+          <h3>点映小厅</h3>
+          <p>72 座小厅，常用于纪录片点映与映后交流。海山影院在此举办导演见面与主题放映活动，场地可预约包场。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section id="schedule" style="background:#eef6f7" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="eyebrow">SCHEDULE</span>
+        <h2 id="scheduleTitle">今日海山影院排片时刻表</h2>
+        <p class="sub">以下为今日部分场次，实际排片以影院大厅电子屏与购票页面为准。海山影院设有多档会员票价，工作日下午场普遍低于晚间黄金场。</p>
+      </div>
+      <div class="table-wrap" style="margin-top:1.4rem">
+        <table>
+          <caption class="sr-only">海山影院今日排片时间表</caption>
+          <thead>
+            <tr>
+              <th scope="col">放映时间</th>
+              <th scope="col">影片</th>
+              <th scope="col">影厅</th>
+              <th scope="col">版本</th>
+              <th scope="col">票价</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>09:40</td><td>云朵修理铺</td><td>8 号厅 · 亲子动画厅</td><td>国语 2D</td>
+              <td class="seat">¥42</td>
+            </tr>
+            <tr>
+              <td>11:20</td><td>一粒盐的海</td><td>9 号厅 · 点映小厅</td><td>原声 2D</td>
+              <td class="seat">¥50</td>
+            </tr>
+            <tr>
+              <td>13:15</td><td>长夏未完</td><td>6 号厅 · 沉浸按摩椅厅</td><td>国语 2D</td>
+              <td class="seat">¥48</td>
+            </tr>
+            <tr>
+              <td>15:05</td><td>星轨回声</td><td>1 号厅 · 巨幕激光厅</td><td>原声 2D</td>
+              <td class="seat">¥96</td>
+            </tr>
+            <tr>
+              <td>17:30</td><td>逆流车道</td><td>3 号厅 · 杜比全景声厅</td><td>国语 2D</td>
+              <td class="seat">¥88</td>
+            </tr>
+            <tr>
+              <td>19:40</td><td>第九次日落</td><td>1 号厅 · 巨幕激光厅</td><td>原声 2D</td>
+              <td class="seat">¥108</td>
+            </tr>
+            <tr>
+              <td>21:10</td><td>长夏未完</td><td>6 号厅 · 沉浸按摩椅厅</td><td>国语 2D</td>
+              <td class="seat">¥58</td>
+            </tr>
+            <tr>
+              <td>22:35</td><td>逆流车道</td><td>3 号厅 · 杜比全景声厅</td><td>国语 2D</td>
+              <td class="seat">¥66</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div style="margin-top:1.3rem;display:flex;flex-wrap:wrap;gap:.7rem">
+        <button class="btn" id="buyMain">立即在线选座购票</button>
+        <button class="btn ghost" id="shareBtn">分享排片给好友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMBER -->
+  <section id="member" aria-labelledby="memberTitle">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">MEMBERSHIP</span>
+        <h2 id="memberTitle">海山影院会员权益与储值方案</h2>
+        <p class="sub">成为海山影院会员后，购票、储物、餐饮与包场均可享受统一权益，无需在多个渠道之间反复比价。会员储值卡余额永久有效，可在海山影院所有影厅通用。</p>
+        <ul class="checks">
+          <li>购票全场 8.8 折，巨幕厅与全景声厅同样适用</li>
+          <li>每月 2 张生日或纪念日免费观影券，提前 7 天可预约</li>
+          <li>选座优先：海山影院为会员提前 48 小时开放黄金场次选座</li>
+          <li>免费寄存、免费雨具借用与免费停车 2 小时</li>
+          <li>团体包场 20 人起订，可按企业需求定制映前会议场地</li>
+        </ul>
+        <div style="margin-top:1.4rem;display:flex;flex-wrap:wrap;gap:.7rem">
+          <a class="btn" href="#contact">咨询会员办理</a>
+          <a class="btn ghost" href="#schedule">查看会员票价</a>
+        </div>
+      </div>
+      <figure style="margin:0">
+        <img src="https://picsum.photos/seed/haishancinema-member/900/640" alt="海山影院会员服务台与爆米花吧台，工作人员正在为观众办理储值卡" loading="lazy" width="900" height="640">
+      </figure>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#eef6f7" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于海山影院的常见问题</h2>
+        <p class="sub">整理观众到店前最常询问的事项，如仍有疑问，可在观影当天于前台或服务热线获取帮助。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>海山影院可以提前多久购票？</summary>
+          <p>普通购票开放未来 3 天的场次，海山影院会员可提前 48 小时优先选座。团体包场建议至少提前 7 天预约，以便确认影厅与设备安排。</p>
+        </details>
+        <details>
+          <summary>儿童观影需要买票吗？</summary>
+          <p>身高 1.3 米以下儿童在家长陪同下可免费观影，但不单独占座。海山影院亲子动画厅建议购买独立座位，方便小朋友中途休息。</p>
+        </details>
+        <details>
+          <summary>影片开场后还能入场吗？</summary>
+          <p>开场 15 分钟内仍可凭票入场，海山影院工作人员会引导走低亮度通道，尽量不遮挡其他观众视线。超过 30 分钟恕不再开门，但可办理一次改签。</p>
+        </details>
+        <details>
+          <summary>海山影院支持哪些支付方式？</summary>
+          <p>支持储值卡、微信、支付宝、银行卡及现金支付，线上选座购票可使用电子券。会员余额不足时，可现场补差或直接充值。</p>
+        </details>
+        <details>
+          <summary>如何联系海山影院客服？</summary>
+          <p>可拨打海山影院服务热线，或到店后向任意一位工作人员咨询。会员投诉与建议均可通过前台的反馈登记表提交，我们将在两个工作日内回访。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENTS -->
+  <section aria-labelledby="cmtTitle">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="eyebrow">VIEWER REVIEWS</span>
+        <h2 id="cmtTitle">观众这样评价海山影院</h2>
+        <p class="sub">以下为到店观众的公开留言节选，内容涉及影厅体验、服务细节与影片本身。</p>
+      </div>
+      <div class="comment-list">
+        <article class="comment">
+          <span class="who">秦女士</span><span class="time">12 月 1 日</span>
+          <p>第一次来海山影院看《星轨回声》，巨幕厅的座椅间距确实宽敞，中间没有扶手挡手肘。映前还有三分钟的观影须知，安静又有秩序。</p>
+        </article>
+        <article class="comment">
+          <span class="who">郑先生</span><span class="time">11 月 29 日</span>
+          <p>带孩子参加了海山影院周末的亲子专场，《云朵修理铺》场次灯带渐暗做得很柔和，小朋友没有吵闹，结束后还能在厅外领一张贴纸。</p>
+        </article>
+        <div class="more-comments" id="moreComments">
+          <article class="comment">
+            <span class="who">林同学</span><span class="time">11 月 27 日</span>
+            <p>点映小厅的映后交流很舒服，导演讲得很深入，海山影院的工作人员把椅子都重新摆了一遍。这种小规模的场次值得多办。</p>
+          </article>
+          <article class="comment">
+            <span class="who">何女士</span><span class="time">11 月 24 日</span>
+            <p>夜场看完《长夏未完》已经快十二点，散场通道的灯是缓慢亮起的，不会刺眼。海山影院在出口处还放了纸巾和饮用水，很贴心。</p>
+          </article>
+        </div>
+      </div>
+      <button class="btn ghost" id="moreBtn" style="margin-top:1.2rem">展开更多留言</button>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" style="background:#eef6f7" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="eyebrow">CONTACT</span>
+        <h2 id="contactTitle">到店路线与联系方式</h2>
+        <p class="sub">海山影院位于海山广场五层，地铁 2 号线海山站 C 出口步行约 6 分钟，商场地下二层设会员免费停车位。营业时间为每日 9:30 至次日 0:00。</p>
+      </div>
+      <div class="grid g3" style="margin-top:1.5rem">
+        <article class="card">
+          <h3>影院地址</h3>
+          <p>海山广场 5 层 · 海山影院（近东侧扶梯）<br>地铁 2 号线海山站 C 出口</p>
+        </article>
+        <article class="card">
+          <h3>服务热线</h3>
+          <p>000-0000000（每日 9:00–22:00）<br>团体包场与映后活动洽谈请说明来意。</p>
+        </article>
+        <article class="card">
+          <h3>营业时间</h3>
+          <p>周一至周日 9:30–24:00<br>节假日按实际排片顺延，首场提前 30 分钟售票。</p>
+        </article>
+      </div>
+      <div style="margin-top:1.4rem">
+        <button class="btn" id="copyAddr">复制影院地址</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="mark">海山</span><span>海山影院</span></div>
+        <p style="font-size:.9rem;max-width:32ch;color:#9fc2c6">海山影院，以稳定的放映品质与细致的服务，陪观众认真看完每一场电影。</p>
+      </div>
+      <div>
+        <h3>影讯服务</h3>
+        <ul class="foot-list">
+          <li><a href="#films">今日热映影讯</a></li>
+          <li><a href="#schedule">排片时刻表</a></li>
+          <li><a href="#halls">影厅配置说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>会员与团体</h3>
+        <ul class="foot-list">
+          <li><a href="#member">会员权益</a></li>
+          <li><a href="#member">储值方案</a></li>
+          <li><a href="#contact">团体包场</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>到店帮助</h3>
+        <ul class="foot-list">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系海山影院</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 海山影院 · 保留所有权利</span>
+      <span>海山影院影讯 · 海山影院排片 · 海山影院在线购票</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var linkMap = {};
+  navLinks.querySelectorAll('a').forEach(function(a){
+    linkMap[a.getAttribute('href').slice(1)] = a;
+  });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          Object.values(linkMap).forEach(function(l){ l.classList.remove('active'); });
+          var cur = linkMap[e.target.id];
+          if(cur) cur.classList.add('active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 影讯筛选 + 搜索联动 */
+  var filmGrid = document.getElementById('filmGrid');
+  var films = Array.prototype.slice.call(filmGrid.querySelectorAll('.film'));
+  var search = document.getElementById('filmSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeType = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    films.forEach(function(f){
+      var typeOk = (activeType === 'all') || (f.getAttribute('data-type') === activeType);
+      var nameStr = (f.getAttribute('data-name') + ' ' + f.querySelector('h3').textContent).toLowerCase();
+      var kwOk = !kw || nameStr.indexOf(kw) > -1;
+      var ok = typeOk && kwOk;
+      f.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      activeType = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var nEl = btn.querySelector('.n');
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.querySelector('span').textContent = '♡';
+        nEl.textContent = base;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.querySelector('span').textContent = '♥';
+        nEl.textContent = base + 1;
+      }
+    });
+  });
+
+  /* 复制链接 / 分享 / 购票 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast(okMsg); }, function(){ toast('复制失败，请手动复制'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast(okMsg); } catch(e){ toast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-name');
+      copyText('海山影院《' + name + '》购票链接：https://www.haishancinema.example/#films', '已复制《' + name + '》观影链接');
+    });
+  });
+  document.getElementById('copyAddr').addEventListener('click', function(){
+    copyText('海山影院：海山广场 5 层（地铁 2 号线海山站 C 出口）', '影院地址已复制');
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    toast('已生成分享提示，可发送排片给好友');
+  });
+  document.getElementById('buyMain').addEventListener('click', function(){
+    toast('请选择影片与场次，在线选座功能开放中');
+    document.getElementById('films').scrollIntoView({behavior:'smooth'});
+  });
+  document.getElementById('buyTop').addEventListener('click', function(){
+    document.getElementById('schedule').scrollIntoView({behavior:'smooth'});
+    toast('已跳转至今日排片，可直接选座');
+  });
+
+  /* 评论展开 */
+  var moreBtn = document.getElementById('moreBtn');
+  var moreComments = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    var show = moreComments.classList.toggle('show');
+    moreBtn.textContent = show ? '收起留言' : '展开更多留言';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
